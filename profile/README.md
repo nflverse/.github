@@ -6,7 +6,7 @@ Most data is stored in releases of the [nflverse/nflverse-data](https://github.c
 
 These can be accessed by any platform or programming language via the web URLs. We also maintain a set of packages to facilitate access to this data and apply modelling.
 
-The [nflverse status page](https://nflverse.github.io/actions/) lists every data workflow and how its recent runs went, so you can check whether a dataset has been updated or an update failed.
+The [nflverse status page](https://status.nflverse.com/) lists every data workflow and how its recent runs went, so you can check whether a dataset has been updated or an update failed.
 
 ## R Packages
 
