@@ -10,9 +10,9 @@ The [nflverse status page](https://status.nflverse.com/) lists every data workfl
 
 ## News
 
-News that spans several packages is posted on [Open Source Football](https://opensourcefootball.com/#category=nflverse%20news):
+News that spans several packages is posted on [nflverse.com](https://nflverse.com/news/):
 
-- 2026-12-14: [nflverse: what's new in late 2026](https://opensourcefootball.com/posts/2026-12-11-nflverse-news/), on new EP, win probability and 4th down models, data fixes, faster packages, clinching scenarios and the status page.
+- 2026-12-14: [nflverse: what's new in late 2026](https://nflverse.com/news/2026-12-11-nflverse-news/), on new EP, win probability and 4th down models, data fixes, faster packages, clinching scenarios and the status page.
 
 ## R Packages
 
